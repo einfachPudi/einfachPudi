@@ -35,7 +35,7 @@ HOLY drink powder & shaker as lootable items for Project Zomboid (B42)
 </td>
 <td width="50%" valign="top">
 
-**[SchlingelAddon](https://github.com/Schlingel-Inc/SchlingelInc)**
+**[SchlingelAddon](https://www.curseforge.com/wow/addons/schlingel-addon)**
 
 Official addon for the Schlingel Inc WoW guild of derHauge and community
 
@@ -51,15 +51,6 @@ Official addon for the Schlingel Inc WoW guild of derHauge and community
 Official addon for the Sauercrowd WoW HC event
 
 [![CurseForge](https://img.shields.io/curseforge/dt/1415334?style=flat-square&logo=curseforge&color=F16436)](https://www.curseforge.com/wow/addons/sauercrowd)
-
-</td>
-<td width="50%" valign="top">
-
-**Endstation**
-
-Modpack for a Project Zomboid RP server
-
-![Project Zomboid](https://img.shields.io/badge/Project_Zomboid-Mod-6B7280?style=flat-square)
 
 </td>
 </tr>
