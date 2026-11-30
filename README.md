@@ -14,7 +14,7 @@ In my spare time I create WoW addons, Project Zomboid mods, and self-host far to
 ## Currently Into
 
 - Building client sites with Next.js — making the web slightly less ugly
-- Bringing a certain drink powder and its shaker into Project Zomboid
+- Modding Project Zomboid, where every update is the apocalypse and my mods are the first to turn
 - Filling our PZ RP server with life and creating some immersive stories (hopefully)
 - Telling myself I don't need another container in my homelab (then adding two)
 
