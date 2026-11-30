@@ -14,7 +14,7 @@ In my spare time I create WoW addons, Project Zomboid mods, and self-host far to
 ## Currently Into
 
 - Building client sites with Next.js — making the web slightly less ugly
-- Diving into GuildWeave rewrites that definitely started as "just a quick fix"
+- Bringing a certain drink powder and its shaker into Project Zomboid
 - Filling our PZ RP server with life and creating some immersive stories (hopefully)
 - Telling myself I don't need another container in my homelab (then adding two)
 
@@ -26,16 +26,16 @@ In my spare time I create WoW addons, Project Zomboid mods, and self-host far to
 <tr>
 <td width="50%" valign="top">
 
-**[GuildWeave](https://github.com/einfachPudi/GuildWeave)**
+**[HolyZomboid](https://github.com/einfachPudi/HolyZomboid)**
 
-Modular ruleset, QoL & UI for WoW anniversary realm guilds
+HOLY drink powder & shaker as lootable items for Project Zomboid (B42)
 
-[![CurseForge](https://img.shields.io/curseforge/dt/1502453?style=flat-square&logo=curseforge&color=F16436)](https://www.curseforge.com/wow/addons/guildweave)
+![Project Zomboid](https://img.shields.io/badge/Project_Zomboid-Mod-6B7280?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
-**[SchlingelAddon](https://github.com/einfachPudi/SchlingelAddon)**
+**[SchlingelAddon](https://github.com/Schlingel-Inc/SchlingelInc)**
 
 Official addon for the Schlingel Inc WoW guild of derHauge and community
 
@@ -46,7 +46,7 @@ Official addon for the Schlingel Inc WoW guild of derHauge and community
 <tr>
 <td width="50%" valign="top">
 
-**[Sauercrowd](https://github.com/Schlingel-Inc/Sauercrowd)**
+**[Sauercrowd](https://www.curseforge.com/wow/addons/sauercrowd)**
 
 Official addon for the Sauercrowd WoW HC event
 
@@ -55,7 +55,7 @@ Official addon for the Sauercrowd WoW HC event
 </td>
 <td width="50%" valign="top">
 
-**[Endstation](https://github.com/Schlingel-Inc/Endstation)**
+**Endstation**
 
 Modpack for a Project Zomboid RP server
 
